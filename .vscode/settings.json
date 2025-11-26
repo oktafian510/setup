@@ -1,0 +1,151 @@
+{
+  // LaTeX Workshop Configuration
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "pdflatex -> bibtex -> pdflatex*2",
+      "tools": [
+        "pdflatex",
+        "bibtex",
+        "pdflatex",
+        "pdflatex"
+      ]
+    },
+    {
+      "name": "xelatex -> bibtex -> xelatex*2",
+      "tools": [
+        "xelatex",
+        "bibtex",
+        "xelatex",
+        "xelatex"
+      ]
+    },
+    {
+      "name": "latexmk (pdf)",
+      "tools": [
+        "latexmk"
+      ]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk",
+      "command": "latexmk",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-pdf",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ]
+    },
+    {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ]
+    },
+    {
+      "name": "bibtex",
+      "command": "bibtex",
+      "args": [
+        "%DOCFILE%"
+      ]
+    },
+    {
+      "name": "xelatex",
+      "command": "xelatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ]
+    }
+  ],
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.clean.fileTypes": [
+    "*.aux",
+    "*.bbl",
+    "*.blg",
+    "*.idx",
+    "*.ind",
+    "*.lof",
+    "*.lot",
+    "*.out",
+    "*.toc",
+    "*.acn",
+    "*.acr",
+    "*.alg",
+    "*.glg",
+    "*.glo",
+    "*.gls",
+    "*.ist",
+    "*.fls",
+    "*.log",
+    "*.fdb_latexmk",
+    "*.synctex.gz"
+  ],
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.latex.autoClean.run": "onBuilt",
+  
+  // LTeX Configuration (Grammar & Spell Checking)
+  "ltex.language": "en-US",
+  "ltex.enabled": [
+    "latex",
+    "markdown",
+    "bibtex",
+    "restructuredtext"
+  ],
+  "ltex.additionalRules.enablePickyRules": true,
+  "ltex.checkFrequency": "save",
+  
+  // Code Spell Checker
+  "cSpell.language": "en,en-US",
+  "cSpell.customDictionaries": {
+    "academic-terms": {
+      "name": "academic-terms",
+      "path": "${workspaceFolder}/.vscode/academic-dictionary.txt",
+      "addWords": true
+    }
+  },
+  
+  // Markdown Configuration
+  "markdown.extension.toc.levels": "1..3",
+  "markdown.extension.print.absoluteImgPath": false,
+  "markdown.extension.math.enabled": true,
+  
+  // Files
+  "[latex]": {
+    "editor.formatOnSave": false,
+    "editor.wordWrap": "on",
+    "editor.suggest.showSnippets": true
+  },
+  "[bibtex]": {
+    "editor.wordWrap": "on",
+    "editor.formatOnSave": false
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": "on",
+      "strings": "on",
+      "other": "on"
+    }
+  },
+  
+  // General Editor Settings for Academic Writing
+  "editor.rulers": [80, 120],
+  "editor.renderWhitespace": "boundary",
+  "editor.wordWrapColumn": 80,
+  "files.associations": {
+    "*.tex": "latex",
+    "*.bib": "bibtex",
+    "*.cls": "latex",
+    "*.sty": "latex"
+  }
+}

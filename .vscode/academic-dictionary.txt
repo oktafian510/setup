@@ -1,0 +1,9 @@
+# Academic Dictionary
+# Add your custom academic terms, abbreviations, and technical words here
+IEEE
+arXiv
+LaTeX
+BibTeX
+aforementioned
+aforementioned
+et al
